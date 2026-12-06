@@ -30,7 +30,8 @@ This commands includes
 ```
 Microsoft Windows [Version 10.0.26200.9711]
 (c) Microsoft Corporation. All rights reserved.
-1.ipconfig
+
+**1.ipconfig**
 C:\Users\acer&gt;ipconfig
 Windows IP Configuration
 Wireless LAN adapter Local Area Connection* 1:
@@ -54,7 +55,8 @@ Ethernet adapter Bluetooth Network Connection:
 Ethernet adapter Ethernet:
  Media State . . . . . . . . . . . : Media disconnected
  Connection-specific DNS Suffix . :
-2.tracert
+
+**2.tracert**
 C:\Users\acer&gt;tracert lms2.ai.saveetha.in
 Tracing route to s1.saveetha.in [2403:8600:c090:42:f000::1122]
 over a maximum of 30 hops:
@@ -74,7 +76,8 @@ over a maximum of 30 hops:
  14 15 ms 8 ms 10 ms 2403:8600:c0a0::212
  15 9 ms 10 ms 15 ms 2403:8600:c090:42:f000::1122
 Trace complete.
-3.nslookup
+
+**3.nslookup**
 C:\Users\acer&gt;nslookup google.com
 Server: reliance.reliance
 Address: 2405:201:e006:b044::c0a8:1d01
@@ -87,7 +90,8 @@ Addresses: 2404:6800:4007:83d::200e
  192.178.158.101
  192.178.158.102
  192.178.158.139
-4.netstat
+
+**4.netstat**
 C:\Users\acer&gt;netstat
 Active Connections
  Proto Local Address Foreign Address State
@@ -107,7 +111,7 @@ Active Connections
  TCP 127.0.0.1:49684 Dhivya:49683 ESTABLISHED
  TCP 127.0.0.1:49685 Dhivya:46936 ESTABLISHED
  TCP 127.0.0.1:49686 Dhivya:46937 ESTABLISHED
-TCP 127.0.0.1:49690 Dhivya:49691 ESTABLISHED
+ TCP 127.0.0.1:49690 Dhivya:49691 ESTABLISHED
  TCP 127.0.0.1:49691 Dhivya:49690 ESTABLISHED
  TCP 127.0.0.1:50982 Dhivya:58995 ESTABLISHED
  TCP 127.0.0.1:53106 Dhivya:58995 ESTABLISHED
@@ -190,7 +194,7 @@ TCP 127.0.0.1:49690 Dhivya:49691 ESTABLISHED
  TCP [2405:201:e006:b044:d036:7e53:4c84:d865]:58161 edge-dgw6-shv-02-del3:https ESTABLISHED
  TCP [2405:201:e006:b044:d036:7e53:4c84:d865]:58172 [2600:9000:2179:5e00:16:7a73:27c0:93a1]:https ESTABLISHED
  TCP [2405:201:e006:b044:d036:7e53:4c84:d865]:58277 lcdels-in-f148:https ESTABLIS
-TCP [2405:201:e006:b044:d036:7e53:4c84:d865]:58309 reliance:domain TIME_WAIT
+ TCP [2405:201:e006:b044:d036:7e53:4c84:d865]:58309 reliance:domain TIME_WAIT
  TCP [2405:201:e006:b044:d036:7e53:4c84:d865]:58517 [2606:4700:9c63:ce32:c5c6:2d8:2d49:6da5]:https TIME_WAIT
  TCP [2405:201:e006:b044:d036:7e53:4c84:d865]:59944 reliance:domain TIME_WAIT
  TCP [2405:201:e006:b044:d036:7e53:4c84:d865]:61143 [2606:4700:9c62:7cbc:c2fe:de8:5ff2:75c4]:https ESTABLISHED
@@ -209,7 +213,8 @@ TCP [2405:201:e006:b044:d036:7e53:4c84:d865]:58309 reliance:domain TIME_WAIT
  TCP [2405:201:e006:b044:d036:7e53:4c84:d865]:64715 lcmaaa-an-in-x03:https TIME_WAIT
  TCP [2405:201:e006:b044:d036:7e53:4c84:d865]:64905 [2600:9000:2179:7600:16:7a73:27c0:93a1]:https ESTABLISHED
  TCP [2405:201:e006:b044:d036:7e53:4c84:d865]:65533 nv-in-f157:https TIME_WAIT
-5.arp -a
+
+**5.arp -a**
 C:\Users\acer&gt;arp -a
 Interface: 192.168.29.57 --- 0xf
  Internet Address Physical Address Type
@@ -222,10 +227,12 @@ Interface: 192.168.29.57 --- 0xf
  224.0.0.252 01-00-5e-00-00-fc static
  239.255.255.250 01-00-5e-7f-ff-fa static
  255.255.255.255 ff-ff-ff-ff-ff-ff static
-6.hostname
+
+**6.hostname**
 C:\Users\acer&gt;hostname
 Dhivya
-7.getmac
+
+**7.getmac**
 C:\Users\acer&gt;getmac
 Physical Address Transport Name
 =================== ==========================================================
@@ -233,7 +240,8 @@ FC-6D-77-6C-71-B7 Media disconnected
 FC-6D-77-6C-71-B3 \Device\Tcpip_{A9BEB744-4216-41EB-826D-7421D2203A5A}
 74-D4-DD-CF-7E-C5 Media disconnected
 N/A Hardware not present
-8.pathping
+
+**8.pathping**
 C:\Users\acer&gt;pathping google.com
 Tracing route to google.com [2404:6800:4007:81f::200e]
 over a maximum of 30 hops:
@@ -247,7 +255,8 @@ Hop RTT Lost/Sent = Pct Lost/Sent = Pct Address
  0/ 100 = 0% |
  1 5ms 0/ 100 = 0% 0/ 100 = 0% 2405:201:e006:b044:ae10:7ff:fe97:e66b
 Trace complete.
-9.route print
+
+**9.route print**
 C:\Users\acer&gt;route print
 ===========================================================================
 Interface List
@@ -295,7 +304,7 @@ Active Routes:
 ===========================================================================
 Persistent Routes:
  None
-9.netsh wlan show interaces
+**10.netsh wlan show interaces**
 C:\Users\acer&gt;netsh wlan show interfaces
 There is 1 interface on the system:
  Name : Wi-Fi
@@ -322,8 +331,8 @@ There is 1 interface on the system:
  QoS MSCS Configured : 0
  QoS Map Configured : 0
  QoS Map Allowed by Policy : 0
-C:\Users\acer&gt;
-10. systeminfo
+
+**10. systeminfo**
 C:\Users\acer&gt;systeminfo
 Host Name: DHIVYA
 OS Name: Microsoft Windows 11 Home Single Language
